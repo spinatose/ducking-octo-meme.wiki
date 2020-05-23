@@ -1,1 +1,1 @@
-This is an initial site page
+Glad you are here. There will be more information following the end of days. 
