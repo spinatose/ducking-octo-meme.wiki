@@ -1,0 +1,1 @@
+This site is not for retail use. Please see manufacturer for more information regarding selling this product.
